@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineered Addition</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-grid"></div>
+
+    <div class="container">
+        <h1>Quantum Add</h1>
+        <div class="subtitle">Arithmetic Engine</div>
+
+        <div class="input-group" id="input-container">
+            <input type="text" class="number-input" placeholder="Enter number..." value="123.45">
+            <input type="text" class="number-input" placeholder="Enter number..." value="678.90">
+        </div>
+
+        <div class="controls">
+            <button class="btn-secondary" onclick="addInput()">+ Add Field</button>
+            <button class="btn-mic" onclick="startVoiceInput()" id="mic-btn" title="Speak to Calculate">🎤
+                Voice</button>
+            <button class="btn-primary" onclick="calculate()">Compute</button>
+        </div>
+
+        <div class="result-area" id="result-area">
+            <div class="result-label">Computed Result</div>
+            <div class="result-value" id="result-display">0.00</div>
+            <div class="loading-bar" id="loading-bar"></div>
+        </div>
+
+        <div class="history-panel">
+            <h3>Recent Calculations</h3>
+            <div id="history-list" class="history-list">
+                <!-- History items will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
